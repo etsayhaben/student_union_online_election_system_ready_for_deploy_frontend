@@ -12,8 +12,7 @@ import ChangePassword from './components/ChangePassword';
 import { Provider } from 'react-redux';
 import store from './components/store';
 import MemberOfParliamentDashboard from './components/MemberOfParliamentDashboard';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import ProtectedRoute from './components/ProtectedRoute'; 
+import { HashRouter as Router, Routes, Route } from 'react-router-dom'; import ProtectedRoute from './components/ProtectedRoute';
 import ElectionCommitteeComp from './components/ElectionCommitteeComp';
 import NoticeDashboard from './components/NoticeDashboard';
 import PostNotices from './components/PostNotices';
@@ -32,10 +31,10 @@ function App() {
                     <Route path="/apply" element={<ApplyForm />} />
                     <Route path="/about" element={<About />} />
                     <Route path="/help" element={<Help />} />
-                    <Route path="/viewResult" element={<ViewResult/>} />
+                    <Route path="/viewResult" element={<ViewResult />} />
 
                     <Route path="/register" element={<Confirmation />} />
-                    
+
                     {/* Protected Routes */}
                     <Route path="/voterDashboard" element={<ProtectedRoute element={<VoterDashboard />} />} />
                     <Route path="/admin" element={<ProtectedRoute element={<AdminDashboard />} />} />
