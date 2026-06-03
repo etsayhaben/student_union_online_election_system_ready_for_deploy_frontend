@@ -390,9 +390,9 @@ const FEATURES = [
 
 const DEMO_USERS = [
     { role: 'Admin', color: '#dc2626', cred: 'main58787012 / 12345678' },
-    { role: 'Member of Parliament', color: '#7c3aed', cred: 'mp123456 / mp123456' },
-    { role: 'Election Committee', color: '#d97706', cred: 'ec987654 / ec987654' },
-    { role: 'Voter', color: '#059669', cred: 'voterquiha01 / voter123' },
+    { role: 'Member of Parliament', color: '#7c3aed', cred: 'main21794810  / 12345678' },
+    { role: 'Election Committee', color: '#d97706', cred: 'main56778412  / 12345678' },
+    { role: 'Voter', color: '#059669', cred: 'voterquiha01 / 12345678' },
 ];
 
 const FLOW = [
